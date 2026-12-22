@@ -1,0 +1,18 @@
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is a field of computer science that
+develops systems that can perform tasks that normally require human
+intelligence.
+
+Machine Learning Machine Learning (ML) is a part of AI. It allows
+computers to learn patterns from data and make predictions.
+
+Generative AI Generative AI can create new content such as text, images,
+audio, and code.
+
+Python Python is a popular programming language used in AI, data
+analysis, and automation.
+
+LangChain LangChain is a framework that helps developers build
+applications powered by language models. Document loaders can read files
+and convert their contents into documents for further processing.
